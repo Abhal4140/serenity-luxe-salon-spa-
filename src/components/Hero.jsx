@@ -107,7 +107,8 @@ export default function Hero() {
       {/* Scroll indicator */}
 
       <motion.div
-        style={{ opacity: textOpacity, position: 'absolute', bottom: '2.5rem', left: '50%', transform: 'translateX(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem', cursor: 'pointer' }}
+        style={{ opacity: textOpacity, position: 'absolute', bottom: '2.5rem', left: 0, right: 0, marginLeft: 'auto', marginRight: 'auto', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', cursor: 'pointer' }}
+
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1.4, duration: 0.7 }}
